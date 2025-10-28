@@ -1,6 +1,7 @@
 ---
 pinned: true
 sdk: gradio
+sdk_version: 5.49.1
 ---
 # Mistral RAG avec Brave Search
 
