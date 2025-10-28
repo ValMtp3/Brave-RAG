@@ -1,5 +1,6 @@
 ---
 pinned: true
+sdk: gradio
 ---
 # Mistral RAG avec Brave Search
 
