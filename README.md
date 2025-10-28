@@ -1,3 +1,6 @@
+---
+pinned: true
+---
 # Mistral RAG avec Brave Search
 
 Projet RAG (Retrieval-Augmented Generation) utilisant:
@@ -56,5 +59,3 @@ python app.py
 4. Les pages sont parsées et filtrées pour extraire le contenu pertinent
 5. Le contenu est synthétisé par le modèle avec citation des sources
 6. La réponse est affichée dans l'interface
-
-
